@@ -2,11 +2,11 @@
 
 ModAVD 是开源的安卓模拟器，在 Windows 上运行 Android 17 应用和游戏。可以多开实例，也可以接入 MAA、AUTO-MAS 等自动化工具。macOS 和 Linux [正在支持中，欢迎参与开发](https://github.com/ModAVD/ModAVD/issues/27)。
 
-[下载](https://github.com/ModAVD/ModAVD/releases/latest) | [文档](https://modavd.github.io/) | [报问题](https://modavd.github.io/guide/feedback) | [参与开发](https://github.com/ModAVD/ModAVD/blob/main/CONTRIBUTING.md) | 交流：[QQ 群](https://qm.qq.com/q/LhFTP5ii4w)、[Discord](https://discord.gg/jauZQgGBH2)、[Discussions](https://github.com/ModAVD/ModAVD/discussions)
+[下载](https://github.com/ModAVD/ModAVD/releases/latest) | [文档](https://modavd.github.io/) | [报问题](https://modavd.github.io/guide/feedback) | [参与开发](https://github.com/ModAVD/ModAVD/blob/main/CONTRIBUTING.md) | 交流：QQ 用户群 1075218579、开发群 333980661、[Discord](https://discord.gg/jauZQgGBH2)、[Discussions](https://github.com/ModAVD/ModAVD/discussions)
 
 ModAVD is an open-source Android emulator that runs Android 17 apps and games on Windows. Run several instances at once, and connect automation tools such as MAA and AUTO-MAS. macOS and Linux support is [in progress, and contributions are welcome](https://github.com/ModAVD/ModAVD/issues/27).
 
-[Download](https://github.com/ModAVD/ModAVD/releases/latest) | [Documentation](https://modavd.github.io/en/) | [Report a problem](https://modavd.github.io/en/guide/feedback) | [Contributing](https://github.com/ModAVD/ModAVD/blob/main/CONTRIBUTING.en.md) | Chat: [QQ group](https://qm.qq.com/q/LhFTP5ii4w), [Discord](https://discord.gg/jauZQgGBH2), [Discussions](https://github.com/ModAVD/ModAVD/discussions)
+[Download](https://github.com/ModAVD/ModAVD/releases/latest) | [Documentation](https://modavd.github.io/en/) | [Report a problem](https://modavd.github.io/en/guide/feedback) | [Contributing](https://github.com/ModAVD/ModAVD/blob/main/CONTRIBUTING.en.md) | Chat: QQ user group 1075218579 and developer group 333980661 (mostly in Chinese), [Discord](https://discord.gg/jauZQgGBH2), [Discussions](https://github.com/ModAVD/ModAVD/discussions)
 
 ### 主要仓库 / Main repositories
 
